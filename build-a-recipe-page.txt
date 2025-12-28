@@ -1,0 +1,42 @@
+** start of index.html **
+
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <title>Tavuk Sote</title>
+    <meta charset="utf-8">
+    </head>
+    <body>
+      <h1>Tavuk Sote</h1>
+      <p>This dish is so tasty and simple to make, it’s on repeat on busy weeknights at my house. Tavuk sote is a simple Turkish classic full of everything that’s good with Mediterranean foods. Here’s my go-to recipe.</p>
+      <img src="https://vidarbergum.com/wp-content/uploads/2021/06/tavuk-sote-turkish-chicken-stew-3.jpg" alt="A bowl of Tavuk Sote.">
+      
+      <h2>Ingredients</h2>
+      <ul>
+        <li>3 Tbsp olive oil</li>
+        <li>600 g chicken filet, thigh or breast, cut into 2 cm cubes
+1 medium onion, roughly chopped</li>
+        <li>2 Turkish green peppers (sivri/çarliston biber), (çarliston biber) or ½ green bell pepper, cored and cut into 1 cm cubes</li>
+        <li>2 red romano peppers, deseeded and cut into 3 cm cubes, or more green peppers</li>
+        <li>50 g tomato paste</li>
+        <li>25 g Turkish hot red pepper paste (acı biber salçası), or more tomato paste</li>
+        <li>1 tsp pul biber (Aleppo pepper)</li>
+        <li>1 tsp sugar</li>
+        <li>250 g tomato, peeled and roughly chopped (c. 2 medium tomatoes)</li>
+        <li>200 ml water</li>   
+        <li>15 g flat-leaf parsley (Italian parsley), finely chopped, plus extra to garnish</li>
+        <li>salt and pepper</li>
+        <h2>Instructions</h2>
+        <ol>
+          <li>Heat a wide, thick bottomed pot over medium/high heat. Add the olive oil and brown the chicken in as many rounds as needed, making sure not to overcrowd the pan. The point is to brown the chicken, not cook it through. Set aside.</li>
+          <li>Turn the heat down to medium/low. Fry the onion and peppers in the same pot until softened, but not coloured, 8-10 minutes, stirring regularly and adding more oil if needed. If anything from the frying of the chicken gets stuck to the bottom of the pan and looks like it might burn, add a splash of water too to dissolve this.</li>
+          <li>Add the tomato paste, hot pepper paste (if using), pul biber and sugar. Fry for another minuter or two, stirring constantly.
+Add the chopped tomatoes, chicken (with any juices) and water. Mix well and bring to the boil, then leave to simmer until the chicken has cooked through, 10-15 minutes.</li>  
+          <li>Take off the heat and mix in the flat-leaf parsley. Leave for another 5 minutes before serving, scattering a little more freshly chopped flat-leaf parsley on top, if you like.</li>
+
+      </body>
+      </html>
+
+** end of index.html **
+

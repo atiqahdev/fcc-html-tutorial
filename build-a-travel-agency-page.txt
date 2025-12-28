@@ -1,0 +1,35 @@
+** start of index.html **
+
+ <!DOCTYPE html>
+ <html lang="en">
+   <head>
+     <meta charset="utf-8"/>
+     <title>Travel Agency Page</title>
+     <meta name="description" content="Where you realise your dream vacations."/>
+     </head>
+     <body>
+       <h1>Vaffel and Tea in Norway!</h1>
+       <p>Here you can experience the wintery snowdays blanketed with the deliciousness of waffles and tea!</p>
+       <h2>Packages</h2>
+       <p>Get ready for a trip around Bergen and Kristiansand in this 6 days 5 nights itinerary! We also offer helicopter trips to Bockfjorden, where the only natural hot springs in Norway reside.</p>
+       <ul>
+         <li><a href="https://www.freecodecamp.org/learn" target="_blank">Group Travels</a></li>
+         <li><a href="https://www.freecodecamp.org/learn" target="_blank">Private Tours</a></li>
+      </ul>
+      <h2>Top Itineraries</h2>
+      <figure>
+        <a href="https://www.freecodecamp.org/learn" target="_blank"><img src="https://www.bowlofdelicious.com/wp-content/uploads/2021/02/Norwegian-Waffles-square.jpg" alt="A plate of Norwegian waffles." width="300" height="300"></a>
+        <figcaption>A plate of freshly made Norwegian waffles.</figcaption>
+        </figure>
+        <figure>
+          <a href="https://www.freecodecamp.org/learn" target="_blank"> <img src="https://www.remitly.com/blog/wp-content/uploads/2024/09/Bergen-092424-01-scaled.jpg" alt="A plate of Norwegian waffles." alt="A row of Bergen houses." width="350" height="300"></a>
+          <figcaption>A row of beautifully arranged Bergen houses.</figcaption></figure>
+          <figure>
+          <a href="https://www.freecodecamp.org/learn" target="_blank"> <img src="https://menofsea.com/wp-content/uploads/2024/03/Bockfjorden04.jpg" alt="Rocky view of Bockfjorden beach" width="350" height="300"></a>
+          <figcaption>Beautiful rocky Bockfjorden beach.</figcaption>
+          </figure>
+       </body>
+   </html>
+
+** end of index.html **
+
