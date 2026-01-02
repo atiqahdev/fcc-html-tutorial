@@ -1,0 +1,54 @@
+<!-- start of index.html -->
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Survey Form</title>
+  </head>
+
+  <body>
+    <h1 id="title">Very Cool Survey Form</h1>
+    <p id="description">Super cool paragraph explanation</p>
+    <form id="survey-form">
+      <label id="name-label">Name (required):</label>
+     <input id="name" type="text" required placeholder="Agnes">
+
+     <label id="email-label">Email (required):</label>
+     <input id="email" type="email" required placeholder="something@nana.com">
+
+     <label id="number-label">Number:</label>
+     <input id="number" type="number" min="2" max="10" placeholder="5">
+<fieldset>
+     <label for="dropdown">Something?</label>
+    <select id="dropdown">
+      <option>Maybe</option>
+      <option>Sure</option>
+      </select>
+      </fieldset>
+<fieldset>
+      <label for="yes">Yes</label>
+      <input type="radio" name="yes-or-no" value="yes">
+      <label for="no">No</label>
+      <input type="radio" name="yes-or-no" value="no">
+</fieldset>
+<fieldset>
+<label for="checkbox-one">Checkbox one</label>
+<input type="checkbox" value="checkboxone">
+<label for="checkbox-two">Checkbox two</label>
+<input type="checkbox" value="checkboxtwo">
+<label for="checkbox-three">Checkbox three</label>
+<input type="checkbox" value="checkboxthree">
+</fieldset>
+
+<label for="anycomments">Any Comments?</label>
+<textarea cols="20" rows="10" id="anycomments"></textarea>
+
+<input type="submit" id="submit">
+
+    </form>
+  </body>
+</html>
+
+<!-- end of index.html -->
+
